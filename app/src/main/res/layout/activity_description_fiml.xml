@@ -22,23 +22,33 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
-            android:padding="16dp">
+            android:padding="0dp">
 
             <ImageView
                 android:id="@+id/imageView"
                 android:layout_width="match_parent"
 
-                android:layout_height="374dp"
+                android:layout_height="408dp"
                 android:adjustViewBounds="true"
                 android:scaleType="centerCrop"
                 android:src="@drawable/descript_img"
                 tools:layout_editor_absoluteX="0dp"
                 tools:layout_editor_absoluteY="-1dp" />
+            <View
+                android:id="@+id/gradientOverlay"
+                android:layout_width="match_parent"
+                android:layout_height="387dp"
+                android:layout_marginTop="-380dp"
+                android:background="@drawable/gradient_overlay"
+                app:layout_constraintBottom_toBottomOf="@id/imageView2"
+                app:layout_constraintEnd_toEndOf="@id/imageView2"
+                app:layout_constraintStart_toStartOf="@id/imageView2" />
 
             <TextView
                 android:layout_width="200dp"
                 android:layout_height="40dp"
                 android:layout_marginTop="-50dp"
+                android:layout_marginStart="5dp"
                 android:text="The Magicians"
 
                 android:textColor="@color/white"
@@ -49,6 +59,7 @@
             <TextView
                 android:layout_width="200dp"
                 android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
                 android:layout_marginTop="10dp"
                 android:text="Описание"
                 android:textColor="@color/white"
@@ -60,6 +71,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:layout_marginStart="5dp"
                 android:layout_marginTop="5dp"
                 android:text="Eliot is in his happy place, unaware that he is being
                 possessed by the Monster. To have control over his
@@ -77,7 +89,9 @@
                 android:layout_width="200dp"
                 android:layout_height="40dp"
                 android:layout_marginTop="10dp"
+                android:layout_marginStart="5dp"
                 android:text="Кадры"
+                android:textStyle="bold"
                 android:textColor="@color/white"
                 android:textSize="30sp"
                 tools:layout_editor_absoluteX="16dp"
